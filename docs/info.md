@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Uses a seven segment display, a button, and a switch. 
 
 ## How to test
 
-Explain how to use your project
+Press the button to increment the number displayed on the sevseg display by 1. Then hit the switch and it will count down every minute until 0. 
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Sevseg display (one digit), button, switch 
